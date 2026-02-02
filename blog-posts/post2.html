@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inner pieces</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="icon" href="../assets/images/psychology-care-logo.jpg" type="image/jpj">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div id="header">
+        <div class="header-txt">
+            <h1>
+                Inner pieces
+            </h1>
+            <div>
+                Thoughts <span class="lowercase">on</span> lifestyle & awareness
+            </div>
+        </div>
+        <div class="header-nav">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#blog-feed">Blog</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#join">Join</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="post">
+        <div class="author">
+            <img src="../assets/images/female-avatar.png" alt="Placeholder girl image" class="author-img">
+            <div class="author-info">
+                Mariam • A student in udacity
+            </div>
+        </div>
+        <h2>Can't Stop Scrolling Through Your Friends' Feed?</h2>
+        <img src="../assets/images/man-texting-on-phone.jpg" alt="Close-up of a person holding a smartphone"
+            class="post-img">
+        <p>
+            Social media is designed to keep us engaged. The endless scroll, the perfectly curated posts,
+            and the dopamine hit from likes and comments make it hard to stop. If you find yourself
+            constantly checking your friends' feeds, comparing your life to theirs, and losing hours in the
+            process, you're not alone. The good news? You can break the cycle. Here’s how.
+        </p>
+
+        <div class="post-step">
+            <h3>Step 1: Recognize the Trap</h3>
+            <p>
+                The first step to change is awareness. Social media platforms use algorithms to keep you hooked.
+                As Tristan Harris said:
+            </p>
+            <blockquote>
+                "Technology is hijacking our minds and society." <div class="blockquote-author">- Tristan Harris</div>
+            </blockquote>
+            <p>
+                Once you understand this, you can take back control.
+            </p>
+        </div>
+
+        <div class="post-step">
+            <h3>Step 2: Set Boundaries</h3>
+            <p>
+                Set specific times to check social media instead of mindlessly opening apps throughout the day.
+            </p>
+            <blockquote>
+                "Discipline is choosing between what you want now and what you want most." <div
+                    class="blockquote-author">- Abraham Lincoln</div>
+            </blockquote>
+        </div>
+
+        <div class="post-step">
+            <h3>Step 3: Curate Your Feed</h3>
+            <p>
+                Unfollow accounts that make you feel inadequate and follow ones that inspire growth and positivity.
+            </p>
+            <blockquote>
+                "Comparison is the thief of joy." <div class="blockquote-author"> - Theodore Roosevelt</div>
+            </blockquote>
+        </div>
+
+        <div class="post-step">
+            <h3>Step 4: Engage with Purpose</h3>
+            <p>
+                Instead of passive scrolling, interact meaningfully with posts that truly interest you.
+            </p>
+            <blockquote>
+                "It’s not about ideas. It’s about making ideas happen." <div class="blockquote-author">- Scott Belsky
+                </div>
+            </blockquote>
+        </div>
+
+        <div class="post-final-thoughts">
+            <h3>Final Thoughts</h3>
+            <p>
+                Breaking the habit of endless scrolling takes effort, but it's worth it. By setting boundaries, curating
+                your feed, and engaging intentionally, you can turn social media into a tool rather than a distraction.
+            </p>
+            <blockquote>
+                "Your time is limited, so don’t waste it living someone else’s life." <div class="blockquote-author">
+                    - Steve Jobs</div>
+            </blockquote>
+        </div>
+        <hr>
+        <div class="social-media-icons">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+        <hr>
+        <div class="post1-num-of-views post-num-of-views">
+            1,235 views
+        </div>
+    </div>
+    <script>
+        function classNavigator(elementClass, url) {
+            let element = document.querySelector(`.${elementClass}`);
+
+            if (element) {
+                element.addEventListener("click", function () {
+                    window.open(url, "_blank");
+                });
+            }
+        }
+
+        classNavigator("header-txt", "../index.html#intro");
+    </script>
+</body>
+
+</html>

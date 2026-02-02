@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inner Pieces</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="icon" href="../assets/images/psychology-care-logo.jpg" type="image/jpj">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div id="header">
+        <div class="header-txt">
+            <h1>
+                Inner pieces
+            </h1>
+            <div>
+                Thoughts <span class="lowercase">on</span> lifestyle & awareness
+            </div>
+        </div>
+        <div class="header-nav">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#blog-feed">Blog</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#join">Join</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="post">
+        <div class="author">
+            <img src="../assets/images/female-avatar.png" alt="Placeholder girl image" class="author-img">
+            <div class="author-info">
+                Mariam • A student in udacity
+            </div>
+        </div>
+
+        <h2>The One Thing I Would Tell My 16-Year-Old Self</h2>
+        <img src="../assets/images/teen-sleeping-on-book.jpg" alt="Tired person resting on a book." class="post-img">
+        <p>
+            At 16, life feels like a whirlwind of emotions, decisions, and expectations. You’re figuring out
+            who you are, what you want, and where you belong in the world. If I could go back and have a
+            conversation with my younger self, there’s one thing I’d make sure to say: <strong>"You don’t
+                have to have it all figured out right now."</strong>
+        </p>
+
+        <div class="post-step">
+            <h3>Step 1: Embrace Growth, Not Perfection</h3>
+            <p>
+                Back then, I believed I had to be perfect at everything. But the truth is, life is about learning and
+                evolving.
+                As Michelle Obama once said:
+            </p>
+        </div>
+
+        <div class="post-step">
+            <h3>Step 2: Prioritize What Truly Matters</h3>
+            <p>
+                It’s easy to get caught up in peer pressure and expectations, but what truly matters is being authentic.
+            </p>
+            <blockquote>
+                "Your time is limited, so don’t waste it living someone else’s life." <div class="blockquote-author">-
+                    Steve Jobs</div>
+            </blockquote>
+        </div>
+
+        <div class="post-step">
+            <h3>Step 3: Take Your Time to Explore</h3>
+            <p>
+                At 16, I felt pressure to have my entire future mapped out. But looking back, I realize exploration is
+                key.
+            </p>
+            <blockquote>
+                "Do not be embarrassed by your failures, learn from them and start again." <div
+                    class="blockquote-author">- Richard Branson</div>
+            </blockquote>
+        </div>
+
+        <div>
+            <h3>Step 4: Be Kind to Yourself</h3>
+            <p>
+                The way you speak to yourself matters. Self-compassion is just as important as ambition.
+            </p>
+            <blockquote>
+                "You yourself, as much as anybody in the entire universe, deserve your love and affection." <div
+                    class="blockquote-author">- Dalai Lama</div>
+            </blockquote>
+        </div>
+
+        <div class="post-final-thoughts">
+            <h3>Final Thoughts</h3>
+            <p>
+                If I could give my 16-year-old self just one piece of advice, it would be to relax, take things one step
+                at a time,
+                and trust the journey. Growth takes time, and that’s okay.
+            </p>
+            <blockquote>
+                "Success is not final, failure is not fatal: it is the courage to continue that counts." <div
+                    class="blockquote-author">- Winston Churchill</div>
+            </blockquote>
+        </div>
+        <hr>
+        <div class="social-media-icons">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-x-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+        <hr>
+        <div class="post1-num-of-views post-num-of-views">
+            1,235 views
+        </div>
+    </div>
+    <script>
+        function classNavigator(elementClass, url) {
+            let element = document.querySelector(`.${elementClass}`);
+
+            if (element) {
+                element.addEventListener("click", function () {
+                    window.open(url, "_blank");
+                });
+            }
+        }
+
+        classNavigator("header-txt", "../index.html#intro");
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+            // Get the current page
+            const page = window.location.pathname;
+
+            // Select all linked stylesheets
+            const stylesheets = document.querySelectorAll('link[rel="stylesheet"]');
+
+            stylesheets.forEach((sheet) => {
+                if (sheet.href.includes("home.css")) {
+                    // Enable home.css only on index.html
+                    sheet.disabled = !(page.includes("index.html") || page === "/");
+                }
+
+                if (sheet.href.includes("post.css")) {
+                    // Enable post.css only on post1.html, post2.html, post3.html
+                    sheet.disabled = !(page.includes("post1.html") || page.includes("post2.html") || page.includes("post3.html"));
+                }
+            });
+        });
+
+
+    </script>
+</body>
+
+</html>

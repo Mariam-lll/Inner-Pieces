@@ -1,0 +1,457 @@
+/* Libre Baskerville */
+@import url("https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap");
+/* EB Garamond */
+@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap");
+/* Montserrat */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@media(max-width: 480px) {
+    body {
+        margin: 0%;
+        color: #414141;
+        background-color: #fffdfd;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    .capitalize {
+        text-transform: capitalize;
+    }
+
+    .lowercase {
+        text-transform: lowercase;
+    }
+
+    #header {
+        position: sticky;
+        top: 0px;
+        background-color: #fffdfd;
+        padding: 1em;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5em;
+    }
+
+    .header-txt {
+        padding: .5em;
+        display: flex;
+        flex-direction: column;
+        cursor: pointer;
+    }
+
+    #header h1 {
+        font-family: "Libre Baskerville", serif;
+        text-transform: capitalize;
+        color: #f1465a;
+        font-size: 2rem;
+        font-weight: 100;
+        margin: 0%;
+        letter-spacing: -3px;
+        text-wrap: nowrap;
+    }
+
+    .header-txt div {
+        font-family: "Montserrat", serif;
+        font-size: 1rem;
+        text-transform: capitalize;
+        margin: 0%;
+        text-wrap: nowrap;
+    }
+
+    .header-txt:hover {
+        cursor: pointer !important;
+    }
+
+    #header ul {
+        display: none;
+    }
+
+    .post {
+        padding: 1em;
+    }
+
+    .author {
+        display: flex;
+        flex-direction: row;
+        font-family: "Montserrat", serif;
+        display: grid;
+        grid-template-rows: 1fr;
+        grid-template-columns: 10vw 1fr;
+        align-items: center;
+    }
+
+    .author-img {
+        border-radius: 50%;
+        width: 10vw;
+        aspect-ratio: 1 / 1;
+    }
+
+    .author-info {
+        padding: 1em;
+        font-size: smaller;
+    }
+
+    .post h2 {
+        font-family: "EB Garamond", serif;
+        text-transform: capitalize;
+        font-size: 2rem;
+        font-weight: 100;
+        margin: 1em 0%;
+        color: #414141;
+    }
+
+    .post-img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 395.99 / 296.99;
+        margin: auto;
+    }
+
+    .post h3 {
+        font-family: "Montserrat", serif;
+        font-size: 1.4rem;
+        font-weight: 300;
+        margin-bottom: 0%;
+    }
+
+    .post p {
+        font-family: "Montserrat", serif;
+    }
+
+    .post blockquote {
+        font-family: "Montserrat", serif;
+        font-style: italic;
+        padding: 1em;
+        border-left: 3px solid #f1465a;
+        font-size: 1.3rem;
+        color: #414141;
+        line-height: 1.3;
+        margin: 1em;
+        margin-left: 0%;
+    }
+
+    .social-media-icons {
+        display: flex;
+        flex-direction: row;
+        gap: 3em;
+        color: #414141;
+        padding: 1em;
+    }
+
+    .post-num-of-views {
+        font-family: "Montserrat", serif;
+        margin: 1em;
+        margin-left: 0%;
+        color: #414141;
+    }
+
+
+}
+
+@media(min-width: 481px) and (max-width: 768px) {
+    body {
+        margin: 0%;
+        color: #414141;
+        background-color: #fffdfd;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    .capitalize {
+        text-transform: capitalize;
+    }
+
+    .lowercase {
+        text-transform: lowercase;
+    }
+
+    #header {
+        position: sticky;
+        top: 0px;
+        background-color: #fffdfd;
+        padding: 1em;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5em;
+    }
+
+    .header-txt {
+        padding: .5em;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header-txt:hover {
+        cursor: pointer;
+    }
+
+    #header h1 {
+        font-family: "Libre Baskerville", serif;
+        text-transform: capitalize;
+        color: #f1465a;
+        font-size: 2.8rem;
+        font-weight: 100;
+        margin: 0%;
+        letter-spacing: -3px;
+        text-wrap: nowrap;
+    }
+
+    .header-txt div {
+        font-family: "Montserrat", serif;
+        font-size: 1rem;
+        text-transform: capitalize;
+        margin: 0%;
+        text-wrap: nowrap;
+    }
+
+    #header ul {
+        display: none;
+    }
+
+    .post {
+        padding: 1em;
+    }
+
+    .author {
+        display: flex;
+        flex-direction: row;
+        font-family: "Montserrat", serif;
+        display: grid;
+        grid-template-rows: 1fr;
+        grid-template-columns: 10vw 1fr;
+        align-items: center;
+    }
+
+    .author-img {
+        border-radius: 50%;
+        width: 10vw;
+        aspect-ratio: 1 / 1;
+    }
+
+    .author-info {
+        padding: 1em;
+        font-size: smaller;
+    }
+
+    .post h2 {
+        font-family: "EB Garamond", serif;
+        text-transform: capitalize;
+        font-size: 2.8rem;
+        font-weight: 100;
+        margin: 1em 0%;
+        color: #414141;
+    }
+
+    .post-img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 395.99 / 296.99;
+        margin: auto;
+    }
+
+    .post h3 {
+        font-family: "Montserrat", serif;
+        font-size: 1.8rem;
+        font-weight: 300;
+        margin-bottom: 0%;
+    }
+
+    .post p {
+        font-family: "Montserrat", serif;
+    }
+
+    .post blockquote {
+        font-family: "Montserrat", serif;
+        font-style: italic;
+        padding: 1em;
+        border-left: 3px solid #f1465a;
+        font-size: 1.3rem;
+        color: #414141;
+        line-height: 1.6;
+        margin: 1em;
+        margin-left: 0%;
+    }
+
+    .social-media-icons {
+        display: flex;
+        flex-direction: row;
+        gap: 3em;
+        color: #414141;
+        padding: 1em;
+    }
+
+    .post-num-of-views {
+        font-family: "Montserrat", serif;
+        margin: 1em;
+        margin-left: 0%;
+        color: #414141;
+    }
+
+}
+
+@media(min-width: 769px) {
+
+    .body {
+        margin: 0%;
+        background-color: #fffdfd;
+        color: #414141;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    #header {
+        position: sticky;
+        top: 0px;
+        background-color: #fffdfd;
+        padding: 1em;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 5em;
+    }
+
+    .header-txt {
+        padding: .5em;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .header-txt:hover {
+        cursor: pointer;
+    }
+
+    #header h1 {
+        font-family: "Libre Baskerville", serif;
+        text-transform: capitalize;
+        color: #f1465a;
+        font-size: 3.8rem;
+        font-weight: 100;
+        margin: 0%;
+        letter-spacing: -3px;
+    }
+
+    .header-txt div {
+        font-family: "Montserrat", serif;
+        font-size: 1rem;
+        text-transform: capitalize;
+        margin: 0%;
+    }
+
+    #header ul {
+        font-family: "Montserrat", serif;
+        text-transform: capitalize;
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        gap: 5em;
+    }
+
+    #header li {
+        display: inline-block;
+    }
+
+    #header a {
+        display: inline-block;
+        font-family: "Montserrat", serif;
+        text-decoration: none;
+        color: #414141
+    }
+
+    #header a:hover,
+    #header a:focus {
+        color: #f1465a;
+    }
+
+    .post {
+        border: 1px solid rgba(0, 0, 0, 0.091);
+        padding: 5em;
+        margin: 5em;
+    }
+
+    .author {
+        display: flex;
+        flex-direction: row;
+        font-family: "Montserrat", serif;
+        display: grid;
+        grid-template-rows: 1fr;
+        grid-template-columns: 5vw 1fr;
+        align-items: center;
+    }
+
+    .author-img {
+        border-radius: 50%;
+        width: 5vw;
+        aspect-ratio: 1 / 1;
+    }
+
+    .author-info {
+        padding: 1em;
+        font-size: smaller;
+    }
+
+    .post h2 {
+        font-family: "EB Garamond", serif;
+        text-transform: capitalize;
+        font-size: 3.8rem;
+        font-weight: 100;
+        margin-top: 1em;
+        margin-bottom: 1em;
+        /* text-align: center; */
+        color: #414141;
+    }
+
+    .post-img {
+        display: block;
+        width: 80%;
+        aspect-ratio: 395.99 / 296.99;
+        margin: auto;
+    }
+
+    .post h3 {
+        font-family: "Montserrat", serif;
+        font-size: 1.8rem;
+        font-weight: 300;
+        margin-bottom: 0%;
+    }
+
+    .post p {
+        font-family: "Montserrat", serif;
+        line-height: 1.6;
+    }
+
+    .post blockquote {
+        font-family: "Montserrat", serif;
+        font-style: italic;
+        padding: 1em;
+        border-left: 3px solid #f1465a;
+        font-size: 1.3rem;
+        color: #414141;
+        line-height: 1.6;
+        margin: 1em;
+        margin-left: 0%;
+    }
+
+    .social-media-icons {
+        display: flex;
+        flex-direction: row;
+        gap: 3em;
+        color: #414141;
+        padding: 1em;
+    }
+
+    .post-num-of-views {
+        font-family: "Montserrat", serif;
+        margin: 1em;
+        margin-left: 0%;
+        color: #414141;
+    }
+
+}
